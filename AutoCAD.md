@@ -9,7 +9,7 @@
 
 
 ### Seer
-1. Create a file named `plugin.json`, copy the following text into the file;
+1. create a file named `plugin.json`, copy the following text into the file;
 ```json
 {
     "name":"ThisNameIsReallyUnimportant",
