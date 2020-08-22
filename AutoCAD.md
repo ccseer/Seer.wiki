@@ -14,11 +14,15 @@
 ```json
 {
     "name":"ThisNameIsReallyUnimportant",
-    "suffix":["dxf", "dxf"],
+    "suffix":["dwg", "dxf"],
     "exec":"i_view64.exe \"*SEER_INPUT_PATH*\"  /convert=\"*SEER_OUTPUT_PATH*.png\""
 }
 ``` 
 2. put the file `plugin.json` in the installation folder of IrfanView;
 2. something important here is that if you installed 32-bit version of IrfanView, there will be no `i_view64.exe` in the installation folder of IrfanView, you need to replace the text `i_view64.exe` with `i_view32.exe` in `plugin.json`;
-2. to be continued...
+2. okay, Seer now, right click Seer's icon in the corner of your taskbar, click `Settings` then select `Plugins` and click on `Local` tab;
+2. click `+` on the bottom, afterwards, chose the file, `plugin.json`, you just created which you have already put in the installation folder of IrfanView;
+2. final step, click `OK` then the AutoCAD formats are supported perfectly.
+
+If anyone who have already made it work, please help me to improve my grammar 😭 and logic of this wiki so that people can understand better.
 
