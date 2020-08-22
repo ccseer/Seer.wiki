@@ -24,5 +24,5 @@
 2. click `+` on the bottom, afterwards, chose the file, `plugin.json`, you just created which you have already put in the installation folder of IrfanView;
 2. final step, click `OK` then the AutoCAD formats are supported perfectly.
 
-If anyone who have already made it work, please help me to improve my grammar 😭 and logic of this wiki so that people can understand better.
+If anyone who have already made it work, please help me to improve my grammar 😭 and logic of this wiki so that people can understand better and easier.
 
