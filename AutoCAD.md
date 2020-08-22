@@ -1,11 +1,11 @@
 ## It is really complicated (for me), so experienced user only.
 
 ### IrfanView
-1. Make sure that you can view **dwg** and **dxf** in IrfanView;
+1. make sure that you can view **dwg** and **dxf** in IrfanView;
       1. install IrfanView: https://www.irfanview.com/;
       2. install plugins: https://www.irfanview.com/plugins.htm;
       3. if you are able to view **dwg** and **dxf** in IrfanView, see _Step 2_.
-2. Again, make sure you can view **dwg** and **dxf** in IrfanView without showing the text `-Evaluation version-`, if this is the case, your plugins are not installed correctly;
+2. again, make sure you can view **dwg** and **dxf** in IrfanView without showing the text `-Evaluation version-`, if this is the case, your plugins are not installed correctly;
 
 
 ### Seer
