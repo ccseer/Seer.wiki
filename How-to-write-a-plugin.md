@@ -1,6 +1,6 @@
 ### Convert unknown type to built-in type
 
-##### Seer takes the first argument as the executor and then replaces the placeholders. `*SEER_INPUT_PATH*` is the absolute file path you just triggered. `*SEER_OUTPUT_PATH*` is the temp file path used to save converted file.
+Seer takes the first argument as the executor and then replaces the placeholders. `*SEER_INPUT_PATH*` is the absolute file path you just triggered. `*SEER_OUTPUT_PATH*` is the temp file path used to save converted file.
 
 ```cmd
 "C:/ApkMetaInfo2Json/ApkMetaInfo2Json.exe" "*SEER_INPUT_PATH*" "*SEER_OUTPUT_PATH*.json"
@@ -35,9 +35,9 @@
   - Seer will automatically delete temporary files older than 20 days.
   - Temporary files will be removed by adding the parameter `*SEER_NO_CACHE*` at the end of the commands.
 
-### 2. Internal Support(OIT)
+### Internal Support(OIT)
 
-##### This kind of plugin can customize the display instead of the built-in display mode of the Seer.
+This kind of plugin can customize the display instead of the built-in display mode of the Seer.
 
 - It needs to be written by Qt/C++.
 - The example code can be found here: [FontViewer](https://github.com/ccseer/FontViewer)
