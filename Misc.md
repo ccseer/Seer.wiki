@@ -1,6 +1,6 @@
 ### Get logs and crash files
 
-1. Open File Explorer, <kbd>Win</kbd> <kbd>E</kbd>
+1. Open File Explorer, press <kbd>Win</kbd> <kbd>E</kbd>
 2. Copy `%TEMP%/Seer` and paste, enter
    
     ![](res/2022-12-17-20-54-33.png)
