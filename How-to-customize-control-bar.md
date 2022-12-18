@@ -1,7 +1,8 @@
 
 ### What
 First, this is the control bar: 
-    ![](res/2022-12-17-18-08-09.png)
+
+![](res/2022-12-17-18-08-09.png)
 
 Generally speaking, the left side is the file-level control buttons, such as using the default program to open the file, locating the file path to the explorer, etc. All these buttons can be hidden in the `Settings - Controls`.
 
@@ -13,10 +14,13 @@ What this document talks about is the leftist.
 ### How
 
 1. Open the `Settings` window and enter a extension.
-    ![](res/2022-12-17-18-11-00.png)
+
+![](res/2022-12-17-18-11-00.png)
+    
 2. Click the `+` button on the right to select the executable program path that can open this file.
 3. Click `OK`. At this time, to preview the file with the extension, there will be one more button in the control bar. It's amazing.
-    ![](res/2022-12-17-18-11-58.png)
+   
+![](res/2022-12-17-18-11-58.png)
 
 
 
@@ -27,11 +31,17 @@ Before customizing it, please make sure you know what you are doing and what thi
 
 Next is the second example:
 1. Enter the suffix name: zip
-   ![](res/2022-12-17-18-13-10.png)
+
+![](res/2022-12-17-18-13-10.png)
+
 2. Click the `+` button next to it to select the execution file path
-   ![](res/2022-12-17-18-13-34.png)
+
+![](res/2022-12-17-18-13-34.png)
+
 3. Click the edit button next to `+` to modify the calling parameters
-   ![](res/2022-12-17-18-14-01.png)
+
+![](res/2022-12-17-18-14-01.png)
+
 4. In this example, the program will call `7z.exe`, replace the placeholder with the full path of the preview file, followed by other parameters, the parameter in this example is `x "*SEER_INPUT_PATH*" -r -y -o"C:\Users\ corey\Downloads\"`
     - Remember to change the name in the path when copying the above parameters, because your name is not Corey.
     - `x`: decompression
@@ -42,4 +52,5 @@ Next is the second example:
     - `"C:\Users\corey\Downloads\"`: the save path after decompression.
 5. Click `OK`
 6. Click the fresh button in Control bar, and the program will call `7z.exe` to decompress the zip file to the path just filled in the parameters, which is `"C:\Users\corey\Downloads\"`. Amazing~
-   ![](res/2022-12-17-18-17-45.png)
+
+![](res/2022-12-17-18-17-45.png)
