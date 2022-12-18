@@ -12,15 +12,18 @@ What this document talks about is the leftist.
 
 ### How
 
-1. Open the `Settings` window and enter a suffix name
+1. Open the `Settings` window and enter a extension.
     ![](res/2022-12-17-18-11-00.png)
-2. Click the `+` button on the right to select the executable program path that can open this file
+2. Click the `+` button on the right to select the executable program path that can open this file.
 3. Click `OK`. At this time, to preview the file with the extension, there will be one more button in the control bar. It's amazing.
     ![](res/2022-12-17-18-11-58.png)
 
 
+
+<br/>
+
 ### Notes
-Before customize it, please make sure you know what you are doing and what this function is for.
+Before customizing it, please make sure you know what you are doing and what this function is for.
 
 Next is the second example:
 1. Enter the suffix name: zip
