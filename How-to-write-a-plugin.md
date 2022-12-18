@@ -35,6 +35,8 @@ Seer takes the first argument as the executor and then replaces the placeholders
   - Seer will automatically delete temporary files older than 20 days.
   - Temporary files will be removed by adding the parameter `*SEER_NO_CACHE*` at the end of the commands.
 
+<br/>
+
 ### Internal Support(OIT)
 
 This kind of plugin can customize the display instead of the built-in display mode of the Seer.

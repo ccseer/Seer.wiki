@@ -6,6 +6,7 @@
 3. If everything goes right, there will be a `Seer.log`. If the program has crashed before, there will also be a `dmp` file
 4. Open the `About` window, click on the address to send an email. It would be even more grateful if you can provide the detailed steps to reproduce the bug~
 
+<br/>
 
 ### Versions
 

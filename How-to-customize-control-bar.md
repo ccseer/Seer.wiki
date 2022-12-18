@@ -11,6 +11,8 @@ The right side is the preview level, which is mainly used to control the display
 What this document talks about is the leftist.
 
 
+<br/>
+
 ### How
 
 1. Open the `Settings` window and enter a extension.

@@ -6,6 +6,8 @@
     ![](res/2022-12-17-17-41-40.png)
 4. Once done, support for the new file types has been added to Seer.
 
+<br/>
+
 ### Notes
 - The extension of file is case insensitive
 - All common formats are already supported internally. Do not add all plug-ins. It is impossible to have all file formats on your computer, and this will waste traffic and memory, which is bad.
