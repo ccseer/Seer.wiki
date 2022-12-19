@@ -7,4 +7,4 @@ Welcome to the Seer wiki!
 - Want to report a bug or request for a feature?
   - please visit here: [Issues](https://github.com/ccseer/Seer/issues)
 - Want to help with the translation?
-  - please visit here: [Translations](https://github.com/ccseer/Seer/tree/master/translation)
+  - please visit here: [Translation](https://github.com/ccseer/Seer/wiki/6.-Translation)
