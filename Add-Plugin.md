@@ -1,5 +1,3 @@
-# Add Plugin
-
 ## How
 
 #### 1. Automatic Plugin Installation
