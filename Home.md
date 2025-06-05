@@ -1,11 +1,13 @@
-<!-- 
-Seer is a powerful file preview tool for Windows, designed to enhance your productivity by allowing you to quickly view the contents of files without opening them in their respective applications. Whether you're a developer, designer, or just someone who works with various file types, Seer makes it easy to access information at a glance. 
+# Home
+
+<!--
+Seer is a powerful file preview tool for Windows, designed to enhance your productivity by allowing you to quickly view the contents of files without opening them in their respective applications. Whether you're a developer, designer, or just someone who works with various file types, Seer makes it easy to access information at a glance.
 -->
 
 ### ✨ Key Features
 
 - **Actively maintained since 2015**  
-  Seer was first released on *`September 28, 2015`*, and has been continuously improved ever since.
+  Seer was first released on _`September 28, 2015`_, and has been continuously improved ever since.
 - **Beautiful UI with dark mode support**  
   Clean, modern interface that looks great in both light and dark themes.
 - **Lightning-fast performance with native C++**  
@@ -24,6 +26,6 @@ Seer is a powerful file preview tool for Windows, designed to enhance your produ
 ### 🔗 Links
 
 - 📖 Frequently Asked Questions can be found on the sidebar on the right.
-- 🐞 Found a bug?  [Issues](https://github.com/ccseer/Seer/issues)
-- 🌐 Help with the translation?  [Translation](https://github.com/ccseer/Seer/wiki/6.-Translation)
+- 🐞 Found a bug? [Issues](https://github.com/ccseer/Seer/issues)
+- 🌐 Help with the translation? [Translation](https://github.com/ccseer/Seer/wiki/6.-Translation)
 - 💡 Anything else? [Discussions](https://github.com/ccseer/Seer/discussions)

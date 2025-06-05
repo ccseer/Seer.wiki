@@ -1,3 +1,5 @@
+# Miscellaneous
+
 ## Under what circumstances will Seer be connected to the Internet?
 
 - Implicitly

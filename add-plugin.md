@@ -1,14 +1,17 @@
+# Add Plugin
+
 ## How
 
 #### 1. Automatic Plugin Installation
+
 > From Seer-4.1.0, you can install plugins automatically.
 
 1. Go to `Settings > Plugins`.
 2. Click the `Available` tab.
 3. Select a plugin from the plugin list then click `Install` from the bottom right.
 4. Seer will download and install the plugin for you automatically.
-> On first use, you will need to select a folder to store your plugins.
-> If the installation fails due to file occupation (e.g., reinstalling after deletion), please restart Seer and try again.
+   > On first use, you will need to select a folder to store your plugins.
+   > If the installation fails due to file occupation (e.g., reinstalling after deletion), please restart Seer and try again.
 
 #### 2. Manual Plugin Installation
 
@@ -16,12 +19,10 @@
 
    <img src="https://raw.githubusercontent.com/wiki/ccseer/Seer/res/2022-12-17-17-42-16.png" width="500">
 
-
 2. All plugins are provided as zip archives which you need to extract on the local system.
 3. Afterwards, switch to the `Local` tab under `Plugins` in Seer's `Settings`, and click on `+`. This opens a file browser which you use to select the `json` file in the folder you have extracted the archive to.
 
    <img src="https://raw.githubusercontent.com/wiki/ccseer/Seer/res/2022-12-17-17-41-40.png" width="500">
-
 
 4. Once done, click `OK` to save, then support for the new file types has been added to Seer.
 
@@ -37,4 +38,3 @@
   - The priority is: `.dll` plugins > conversion-based plugins > viewer scripts.
   - For plugin conflicts, Seer will follow the order shown in the table.
   - You can drag and reorder plugins to change their priority.
-

@@ -1,3 +1,5 @@
+# Launch from Control Bar
+
 ## What
 
 First, this is the control bar.
