@@ -1,5 +1,3 @@
-# Home
-
 <!--
 Seer is a powerful file preview tool for Windows, designed to enhance your productivity by allowing you to quickly view the contents of files without opening them in their respective applications. Whether you're a developer, designer, or just someone who works with various file types, Seer makes it easy to access information at a glance.
 -->
