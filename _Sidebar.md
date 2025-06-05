@@ -1,6 +1,6 @@
 - 🏠 [Home](Home)
 
-- 🧩 [Add Plugin](add-plugin)
+- 🧩 [Add Plugin](adding-plugins)
 
 - 🚀 [Launch from Control Bar](add-ctrlbar)
 
