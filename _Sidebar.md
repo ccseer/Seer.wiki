@@ -1,19 +1,19 @@
-- [Home](Home)
+- 🏠 [Home](Home)
 
-- [Add Plugin](add-plugin)
+- 🧩 [Add Plugin](add-plugin)
 
-- [Launch from Control Bar](add-ctrlbar)
+- 🚀 [Launch from Control Bar](add-ctrlbar)
 
-- [Create Plugin](create-plugin)
+- 🛠️ [Create Plugin](create-plugin)
 
-- [Integration with 3rd party software](integration-3rd-party-software)
+- 🔗 [Integration with 3rd Party Software](integration-3rd-party-software)
 
-- [Configure user.ini](user-ini)
+- ⚙️ [Configure user.ini](user-ini)
 
-- [Script Usage](scripts)
+- 📜 [Script Usage](scripts)
 
-- [Create Script](create-script)
+- ✍️ [Create Script](create-script)
 
-- [Translation](i18n) 
+- 🌍 [Translation](i18n)
 
-- [Misc](misc)
+- 📚 [Misc](misc)
