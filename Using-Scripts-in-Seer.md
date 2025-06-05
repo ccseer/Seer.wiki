@@ -1,5 +1,3 @@
-# Script Usage
-
 ## What
 
 This module provides the ability to have more features and more customization for preview, control bar and property view.
