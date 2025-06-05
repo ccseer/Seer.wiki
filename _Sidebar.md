@@ -17,3 +17,6 @@
 - 🌍 [Translation](i18n)
 
 - 📚 [Misc](misc)
+
+- 📰 [Release Notes](https://github.com/ccseer/Seer/discussions/categories/relnotes)
+
