@@ -1,5 +1,3 @@
-# Translation
-
 Seer is available in multiple languages, thanks to the contributions of the community. If you would like to help translate Seer into your language, please follow the instructions below.
 
 ## How
