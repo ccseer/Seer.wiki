@@ -1,5 +1,3 @@
-# Configure user.ini
-
 ## How
 
 1. Exit the Seer
