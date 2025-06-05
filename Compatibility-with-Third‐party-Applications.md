@@ -1,5 +1,3 @@
-# Integration with Third-party Software
-
 ### [Seer-IPC](https://github.com/ccseer/Seer-sdk)
 
 ### ACustomApp
