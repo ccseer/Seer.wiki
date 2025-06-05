@@ -1,4 +1,4 @@
-- 🏠 [Home](Welcome-to-Seer)
+- 🏠 [Home](Home)
 
 - 🧩 [Add Plugin](add-plugin)
 
