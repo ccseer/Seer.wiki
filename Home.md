@@ -5,11 +5,9 @@ Seer is a powerful file preview tool for Windows, designed to enhance your produ
 ### ✨ Key Features
 
 - **Actively maintained since 2015**  
-  Seer was first released on _`September 28, 2015`_, and has been continuously improved ever since.
+  Seer, the first Quick Look tool ever released for Windows, was launched on _`September 28, 2015`_, and has been continuously improved ever since.
 - **Beautiful UI with dark mode support**  
   Clean, modern interface that looks great in both light and dark themes.
-- **Lightning-fast performance with native C++**  
-  Built in C++ for maximum speed and responsiveness on Windows.
 - **Handles extreme workloads effortlessly**  
   Instantly previews massive archives, multi-gigabyte text files, or PDFs with tens of thousands of pages.
 - **Highly customizable**  
@@ -20,6 +18,8 @@ Seer is a powerful file preview tool for Windows, designed to enhance your produ
   Supports hundreds of file types: video, audio, images, markdown, Office docs, folders, web pages, and more.
 - **Lightweight and efficient**  
   Uses minimal memory even with large files — optimized for everyday use and power users alike.
+- **Lightning-fast performance with native C++**  
+  Built in C++ for maximum speed and responsiveness on Windows, <u>**simply the best in its class.**</u>.
 
 ### 🔗 Links
 
