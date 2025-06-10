@@ -28,11 +28,11 @@
 - `show_time_indication` whether to display the time indicator in the control bar. _true/false_
 - `audio_remember_playback_pos` whether to remember audio playback records. _true/false_
 - `video_remember_playback_pos` whether to remember video playback records. _true/false_
-- `window_size` Controls the relative size of the preview window as a fraction of the screen size. _[0.01, 0.95]_
+- `window_size` Controls the relative size of the preview window as a fraction of the screen size. _[0.01, 0.99]_
   - final window size will be clamped between a hardcoded minimal size and `Maximum preview size` in Settings - Advanced
   - default value `1`: auto-sizing
 - `exclude`: Used to exclude built-in file types from preview
-  - Case-insensitive. Multiple extensions should be separated by commas: `extra_support = xps, eps`
+  - Case-insensitive. Multiple extensions should be separated by commas: `exclude = xps, eps`
   - Once set, the specified extensions will not appear under `Settings > Types`, and files of these types will not be loaded during preview
 
 ### [PDF]
