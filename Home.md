@@ -25,5 +25,5 @@ Seer is a powerful file preview tool for Windows, designed to enhance your produ
 
 - 📖 Frequently Asked Questions can be found on the sidebar on the right.
 - 🐞 Found a bug? [Issues](https://github.com/ccseer/Seer/issues)
-- 🌐 Help with the translation? [Translation](https://github.com/ccseer/Seer/wiki/6.-Translation)
+- 🌐 Help with the translation? [Translation](https://github.com/ccseer/Seer/wiki/Translating-Seer-Interface)
 - 💡 Anything else? [Discussions](https://github.com/ccseer/Seer/discussions)
