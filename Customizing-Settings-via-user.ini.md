@@ -16,6 +16,10 @@
 - `temp_file_expire_days` When the current time minus the creation time of the temporary file is greater than this value, the temporary file will be deleted
 - `load_cloud_files` Whether to load online files. _true/false_
 - `enable_esc_key` The ESC key will hide the main preview window when it is visible, regardless of whether the window is currently focused. _true/false_
+- `loading_delay_ms`: Delay threshold (in milliseconds) before showing the preview loading screen. Default is _200_
+  - If the value is less than 200, the loading screen will be shown for every preview.
+  - If the value is 200 or greater, the loading screen will only appear if the next preview takes longer than this threshold to load.
+  - Skipping the loading screen makes the preview experience smoother and more seamless.
 
 ### [Media]
 
