@@ -18,6 +18,8 @@
 2. New version is released 2~7 days later than the Desktop version due to the certification process
 3. Possibly, Seer may not be able to save the INI files (currently, it can be solved by manually moving the these INI files to the Seer folder under the Documents)
 4. Possibly, Seer may exit automatically during the sleep of system
+5. I don’t have any control over licenses purchased through the Microsoft Store.
+   - This means I’m unable to perform actions such as deactivation, license revocation, or removal of devices for Store purchases — these are all managed entirely by Microsoft.
 
 <br/>
 
