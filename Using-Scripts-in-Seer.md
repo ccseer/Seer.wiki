@@ -39,7 +39,7 @@ This module provides the ability to have more features and more customization fo
 
   <img src="https://github.com/ccseer/Seer/wiki/res/2022-12-25-18-53-01.png" width="500">
 
-#### Preview
+<!-- #### Preview
 
 ##### [ipynb](https://github.com/ccseer/Seer-Scripts/tree/main/preview/ipynb)
 
@@ -54,6 +54,6 @@ This module provides the ability to have more features and more customization fo
 
 - this script converts the input ebook to html file, then Seer loads the html to show the ebook contents
 
-  <img src="https://github.com/ccseer/Seer/wiki/res/2022-12-28-21-38-33.png" width="500">
+  <img src="https://github.com/ccseer/Seer/wiki/res/2022-12-28-21-38-33.png" width="500"> -->
 
 <br/>
