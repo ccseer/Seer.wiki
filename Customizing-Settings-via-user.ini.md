@@ -16,6 +16,7 @@
 - `temp_file_expire_days` When the current time minus the creation time of the temporary file is greater than this value, the temporary file will be deleted
 - `load_cloud_files` Whether to load online files. _true/false_
 - `enable_esc_key` The ESC key will hide the main preview window when it is visible, regardless of whether the window is currently focused. _true/false_
+- `titlebar_hide_separate_btn` Whether to hide the separate window button in the title bar. _true/false_
 - `loading_delay_ms`: Delay threshold (in milliseconds) before showing the preview loading screen. Default is _200_
   - If the value is less than 200, the loading screen will be shown for every preview.
   - If the value is 200 or greater, the loading screen will only appear if the next preview takes longer than this threshold to load.
@@ -59,6 +60,7 @@
 - `line_threshold` the maximum number of words in a single line, when the number of words in a single line is too large, the interface will be obviously stuck. _10000_
 - `minimap_scale` minimap content scaling factor, range is [0.5, 2.0], default is 1.0
 - `custom_font` custom font, make sure the font is installed on the system, and the font name is correct.
+- `remember_pos` whether to remember the last scroll position of the large text file. _true/false_
 - `custom_theme` set one of these options to modify the code highlighting color.
   - "Atom One Dark", "Atom One Light", "Breeze Dark", "Breeze Light", "Catppuccin Frappé", "Catppuccin Latte", "Catppuccin Macchiato", "Catppuccin Mocha", "Dracula", "Falcon", "GitHub Dark", "GitHub Light", "Homunculus", "Monokai", "Nord", "Oblivion", "Printing", "Radical", "Solarized Dark", "Solarized Light", "Tokyo Night", "Tokyo Night Light", "Tokyo Night Storm", "VSCodium Dark", "Vim Dark", "ayu Dark", "ayu Light", "ayu Mirage", "gruvbox Dark", "gruvbox Light"
   - By default, Seer uses either `"GitHub Dark"` or `"GitHub Light"` based on the current theme.
@@ -79,6 +81,7 @@
 ### [WebView]
 
 - `markdown_use_heti` used to render markdown, [heti](https://github.com/sivan/heti) is used by default when no custom css is specified. _true/false_
+- `show_save_as_pdf_btn` whether to display the "Save as PDF" button in the control bar for Markdown files. _true/false_
 - `window_size` see [Media - window_size]
 - `extra_support` see [Media - extra_support]
 - `exclude` see [Media - exclude]
