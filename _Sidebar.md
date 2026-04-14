@@ -14,8 +14,6 @@
 
 - ✍️ [Create Script](Writing-Custom-Scripts)
 
-- 🌍 [Translation](Translating-Seer-Interface)
-
 - 📚 [Misc](Tips,-Notes-&-Extras)
 
 - 📰 [Release Notes](https://github.com/ccseer/Seer/discussions/categories/relnotes)
