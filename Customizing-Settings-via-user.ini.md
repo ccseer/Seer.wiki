@@ -14,9 +14,9 @@
 - `tray_icon_style` system tray icon. _default/dark/light/blue_
 - `use_trigger_key_close` Whether to hide the window with the space bar when the main preview window has focus. _true/false_
 - `temp_file_expire_days` When the current time minus the creation time of the temporary file is greater than this value, the temporary file will be deleted
-- `load_cloud_files` Whether to load online files. _true/false_
 - `enable_esc_key` The ESC key will hide the main preview window when it is visible, regardless of whether the window is currently focused. _true/false_
 - `titlebar_hide_separate_btn` Whether to hide the separate window button in the title bar. _true/false_
+- `ignored_extensions` completely ignores Seer's spacebar preview response for specified file extensions. Case-insensitive, separated by commas or spaces, e.g. `ignored_extensions = exe, msi`
 - `loading_delay_ms`: Delay threshold (in milliseconds) before showing the preview loading screen. Default is _200_
   - If the value is less than 200, the loading screen will be shown for every preview.
   - If the value is 200 or greater, the loading screen will only appear if the next preview takes longer than this threshold to load.
@@ -42,9 +42,9 @@
 
 ### [PDF]
 
-- `fit_width_at_first` whether to fit the page width by default. _true/false_
-- `show_outline_button` whether to display the outline button in the control bar. _true/false_
+- `show_sidebar_button` whether to display the sidebar (outline/thumbnails/notes) button in the control bar. _true/false_
 - `show_sidebar_left` whether to display sidebar on the left. _true/false_
+- `fit_w` / `fit_h` Default page width/height bounding dimensions (in pixels) for PDF rendering. Default is `960`.
 - `window_size` see [Media - window_size]
 - `exclude` see [Media - exclude]
 - `extra_support` Additional extension support
@@ -91,3 +91,8 @@
 - `extra_support` see [Media - extra_support]
 - `window_size` see [Media - window_size]
 - `exclude` see [Media - exclude]
+
+### [SystemViewer]
+
+- `exclude` see [Media - exclude], used to exclude extensions from being handled by the Windows System Preview Handler.
+

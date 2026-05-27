@@ -55,3 +55,15 @@ Next is the second example:
 6. Click the fresh button in Control bar, and the program will call `7z.exe` to decompress the zip file to the path just filled in the parameters, which is `"C:\Users\corey\Downloads\"`. Amazing~
 
    <img src="https://github.com/ccseer/Seer/wiki/res/2022-12-17-18-17-45.png" width="500">
+
+<br/>
+
+## Special Target Tokens
+
+Instead of entering a long list of specific extensions, you can use these special reserved tokens in the extension input field:
+
+- `${type_folder}`: Matches **directories/folders** only.
+- `${type_file}`: Matches **any file**, including files without any extension/suffix.
+- `${type_all}`: Matches **both files and directories/folders** (universal match).
+
+These tokens are case-insensitive and can be used alone or mixed with plain extensions (separated by spaces). For example, entering `png jpg ${type_folder}` will show the program's button for PNG files, JPG files, and folders.
